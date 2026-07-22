@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gold Price - Prophet Forecast (AED)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Gold Price - Train/Test + 1 Year Forecast (AED)</h1>
+      <p class="subtitle">Source: Yahoo Finance (GC=F), converted USD to AED, Prophet model selection by RMSE</p>
+
+      <div class="actions">
+        <a id="csvLink" class="button-link" href="prophet_chart_data_aed.csv" download>
+          Download Prophet Chart CSV (AED)
+        </a>
+        <a id="rawCsvLink" class="button-link" href="gold_price_5y_yahoo_aed.csv" download>
+          Download Raw 5Y CSV (AED)
+        </a>
+        <span id="status" class="status">Loading data...</span>
+      </div>
+
+      <div class="slider-row">
+        <label for="dayRange">Visible days:</label>
+        <input id="dayRange" type="range" min="30" max="365" step="1" value="365">
+        <span id="dayRangeValue">365</span>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas id="goldChart" aria-label="Gold price line chart" role="img"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

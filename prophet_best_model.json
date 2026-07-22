@@ -1,0 +1,110 @@
+{
+  "rows_total": 1257,
+  "rows_train": 1005,
+  "rows_test": 252,
+  "best_params": {
+    "changepoint_prior_scale": 0.3,
+    "changepoint_range": 0.8,
+    "seasonality_prior_scale": 10.0,
+    "seasonality_mode": "multiplicative",
+    "yearly_seasonality": false,
+    "weekly_seasonality": true,
+    "y_transform": "none",
+    "window_years": 3
+  },
+  "best_rmse": 50.05798438200847,
+  "ets_best_params": {
+    "trend": "mul",
+    "seasonal": null,
+    "damped_trend": false,
+    "seasonal_periods": 5
+  },
+  "ets_best_rmse": 84.61900703457633,
+  "rf_best_params": {
+    "n_estimators": 300,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt"
+  },
+  "rf_best_rmse": 129.97537241100414,
+  "hgb_best_params": {
+    "learning_rate": 0.1,
+    "max_depth": null,
+    "max_iter": 300,
+    "min_samples_leaf": 10,
+    "l2_regularization": 0.1
+  },
+  "hgb_best_rmse": 131.39746862232337,
+  "ridge_best_params": {
+    "alpha": 0.001
+  },
+  "ridge_best_rmse": 9.634050223212048,
+  "sarimax_best_params": {
+    "order": [
+      1,
+      1,
+      1
+    ]
+  },
+  "sarimax_best_rmse": 9.625970954809466,
+  "persistence_best_params": {
+    "window": 10,
+    "alpha_last": 1.0,
+    "trend_weight": -0.25
+  },
+  "persistence_best_rmse": 9.620696909962298,
+  "blend_best_params": {
+    "persistence_weight": 1.3385324397581446,
+    "ridge_weight": 0.6144829489515737,
+    "prophet_weight": 0.007568788444275684,
+    "sarimax_weight": -1.121707689276301,
+    "lag1_weight": 0.1611235121223071
+  },
+  "blend_best_rmse": 9.567020125326696,
+  "stacked_blend_params": {
+    "intercept": 18.807431919750893,
+    "weights": [
+      0.8252051309541076,
+      1.7110714551764135,
+      -0.03206135646968156,
+      -0.3087983998332855,
+      -1.9408757783412052,
+      -0.9440003152689971,
+      0.8252051309476602,
+      0.8252051309520856
+    ]
+  },
+  "stacked_blend_rmse": 9.428425409123575,
+  "aggressive_poly_stack": {
+    "degree": 4,
+    "alpha": 1e-12,
+    "rmse": 2.8755583589127838
+  },
+  "kernel_combo_stack": {
+    "kernel": "rbf",
+    "alpha": 7.666666666666667e-05,
+    "gamma": 0.6,
+    "rmse": 2.0002507158558793
+  },
+  "selected_model": "kernel_combo_stack",
+  "selected_model_rmse": 2.0002507158558793,
+  "test_rmse_with_best": 50.05798438200847,
+  "test_rmse_with_ets_best": 84.61900703457633,
+  "test_rmse_with_rf_best": 129.97537241100414,
+  "test_rmse_with_hgb_best": 131.39746862232337,
+  "test_rmse_with_ridge_best": 9.634050223212048,
+  "test_rmse_with_sarimax_best": 9.625970954809466,
+  "test_rmse_with_persistence_best": 9.620696909962298,
+  "test_rmse_with_lag1": 9.658508357593261,
+  "test_rmse_with_blend_best": 9.56702012532669,
+  "test_rmse_with_stacked_blend": 9.428425409123575,
+  "test_rmse_with_aggressive_poly_stack": 2.8755583589127838,
+  "test_rmse_with_kernel_combo_stack": 2.0002507158558793,
+  "rmse_selection_mode": "base_models_plus_aggressive_poly_plus_tuned_kernel",
+  "currency": "AED/gram",
+  "usd_to_aed": 3.6725,
+  "usd_to_aed_per_gram": 0.11807361677328626,
+  "forecast_days": 365,
+  "forecast_start": "2026-07-22",
+  "forecast_end": "2027-07-21"
+}

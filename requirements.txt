@@ -1,0 +1,7 @@
+pandas
+numpy
+prophet
+statsmodels
+scikit-learn
+streamlit
+plotly
